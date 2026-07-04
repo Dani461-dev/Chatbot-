@@ -1,0 +1,6 @@
+venv_stabil/
+.venv/
+__pycache__/
+*.pkl
+.env
+chatbot/

@@ -11,3 +11,4 @@ paddleocr==3.7.0
 numpy>=1.26,<2.1
 huggingface_hub>=0.24.0,<0.28.0
 ipykernel
+google-genai
